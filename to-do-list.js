@@ -1,3 +1,4 @@
+window.onload=loadTasks()
 function addTask() {
     const taskInput = document.getElementById('taskInput');
     const addbutton = document.getElementById('addbutton');
